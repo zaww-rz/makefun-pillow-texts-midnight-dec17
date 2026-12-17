@@ -1,0 +1,12 @@
+Your Pillow Texts You at Midnight (make.fun bounty u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364)
+
+One short funny line, the 12 a.m. message from the thing you sleep on.
+A pillow finally gets the last word at midnight: the message a pillow would
+send the person sleeping on it, built to land a laugh in a single shot and
+to finish with a period. Lines stay within 140 characters. A judge model
+compares entries two at a time, weighing the pillow's voice, the timing of
+the punchline and how fresh the idea feels, with funny counting most.
+Free entry; $2 pool split across the top three lines.
+
+Format: main.py writes one line (1-140 characters, ending with a period)
+to /output/entry.txt.
